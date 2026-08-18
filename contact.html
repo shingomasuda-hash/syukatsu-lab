@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ | 関西就活ラボ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">関西就活<span>ラボ</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="interviews.html">企業インタビュー</a></li>
+          <li><a href="events.html">イベント情報</a></li>
+          <li><a href="about.html">ラボについて</a></li>
+          <li><a href="contact.html" class="active">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a href="https://www.instagram.com/" class="btn btn-outline" style="border-color:var(--primary);color:var(--primary);" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero hero-contact">
+    <div class="container">
+      <h1>お問い合わせ</h1>
+      <p class="sub">企業様・学生様、それぞれのご相談を<br>お気軽にお寄せください。</p>
+    </div>
+  </section>
+
+  <section style="padding-top:50px;">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>企業様向け</h3>
+          <p>取材のご依頼、イベントへの協賛・出展、学生への情報発信など、お気軽にご相談ください。</p>
+          <form action="#" method="post" onsubmit="alert('このプロトタイプでは実際の送信はできません。'); return false;">
+            <div class="form-group"><label>会社名</label><input type="text" required></div>
+            <div class="form-group"><label>ご担当者名</label><input type="text" required></div>
+            <div class="form-group"><label>メールアドレス</label><input type="email" required></div>
+            <div class="form-group"><label>お問い合わせ種別</label>
+              <select><option>取材のご依頼</option><option>イベント協賛・出展</option><option>その他</option></select>
+            </div>
+            <div class="form-group"><label>お問い合わせ内容</label><textarea required></textarea></div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">送信する</button>
+          </form>
+        </div>
+        <div class="contact-card">
+          <h3>学生様向け</h3>
+          <p>イベント参加希望、就活相談、OB訪問希望など、お気軽にご連絡ください。</p>
+          <form action="#" method="post" onsubmit="alert('このプロトタイプでは実際の送信はできません。'); return false;">
+            <div class="form-group"><label>お名前</label><input type="text" required></div>
+            <div class="form-group"><label>大学名・学年</label><input type="text" placeholder="例：○○大学 3年" required></div>
+            <div class="form-group"><label>メールアドレス</label><input type="email" required></div>
+            <div class="form-group"><label>お問い合わせ種別</label>
+              <select><option>イベント参加希望</option><option>就活相談</option><option>OB訪問希望</option><option>その他</option></select>
+            </div>
+            <div class="form-group"><label>お問い合わせ内容</label><textarea required></textarea></div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">送信する</button>
+          </form>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:50px;padding:30px;background:var(--bg-light);border-radius:12px;">
+        <p style="color:var(--text-light);margin-bottom:16px;">InstagramのDMでもお気軽にご連絡ください。</p>
+        <a href="https://www.instagram.com/" class="btn btn-outline" style="border-color:var(--primary);color:var(--primary);" target="_blank" rel="noopener">Instagramへ</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">関西就活<span>ラボ</span></div>
+          <p class="footer-desc">大手だけが正解じゃない。関西の優良企業と学生をつなぐ、リアルな就活メディア。</p>
+        </div>
+        <div class="footer-links">
+          <h4>コンテンツ</h4>
+          <ul>
+            <li><a href="interviews.html">企業インタビュー</a></li>
+            <li><a href="events.html">イベント情報</a></li>
+            <li><a href="about.html">ラボについて</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>リンク</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="contact.html">お問い合わせ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 関西就活ラボ. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>
